@@ -1,6 +1,6 @@
-# misp-jupyter-notebook-ex
+# MISP Jupyter Notebook Example
 
-Example Jupyter notebook accompanying the **Kraven Security MISP YouTube livestream series**.
+Example Jupyter notebook accompanying the [**Kraven Security MISP YouTube livestream series**](https://www.youtube.com/playlist?list=PLtrYdFbyvu7xF2czFVtXOu8yMwQKP23FJ).
 
 The notebook (`misp-api-livestream.ipynb`) walks through the full threat-intel lifecycle using **PyMISP** — the official Python wrapper for the MISP REST API:
 
